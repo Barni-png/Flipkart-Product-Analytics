@@ -19,7 +19,7 @@ This project builds a complete, beginner-friendly analytics pipeline from raw CS
 3. Design and populate a MySQL database (`flipkart_db`) with tables and views.
 4. Run business-oriented SQL queries (`COUNT`, `AVG`, `MIN`, `MAX`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, subquery, `UNION ALL`, `VIEW` + `JOIN`).
 5. Build an interactive, secure Streamlit dashboard with dynamic filters, CRUD operations, and a SQL Query Explorer.
-6. Design a 3-page Power BI dashboard answering all 17 visualization questions.
+6. Design Power BI dashboard.
 7. Summarize real, data-backed business insights and recommendations.
 
 ---
@@ -38,7 +38,7 @@ Flipkart_Anti/
 ├── .env                              # Safe DB credential template
 ├── .gitignore                                  # Prevents committing secrets (.env)
 ├── requirements.txt                            # Python dependencies
-├── PowerBI_Dashboard_Guide.md                  # 3-page Power BI build guide & DAX (Phase 6)
+├── PowerBI_Dashboard_Guide.md                  # Power BI build / DAX
 ├── Business_Insights_Report.md                 # Verified executive findings & recommendations
 └── README.md                                   # Project documentation
 ```
@@ -62,7 +62,7 @@ Cleaned CSV (32,895 rows, 0 nulls, 0 duplicates)
    │              ├──▶ SQL Business Analysis (18 Queries)
    │              └──▶ Streamlit Dashboard (app.py — Live KPIs, CRUD, SQL Explorer)
    │
-   └──▶ Power BI Dashboard (3 Report Pages, 17 Visualization Questions)
+   └──▶ Power BI Dashboard
 ```
 
 ---
@@ -79,7 +79,7 @@ Cleaned CSV (32,895 rows, 0 nulls, 0 duplicates)
 ## 🛠️ Technologies Used
 
 - **Python 3** — Pandas, NumPy, Matplotlib, Seaborn, Plotly
-- **Google Colab / Jupyter Notebook** — Data Cleaning & EDA
+- **Google Colab** — Data Cleaning & EDA
 - **MySQL 8.0 & MySQL Workbench** — Relational Database & SQL Analysis
 - **Streamlit & `streamlit-option-menu`** — Interactive Web Dashboard
 - **SQLAlchemy & PyMySQL** — Database Connectivity
@@ -129,9 +129,9 @@ The dashboard includes 6 pages:
 
 ### 5. Build the Power BI Dashboard
 Follow the step-by-step instructions and DAX measures in **`PowerBI_Dashboard_Guide.md`** to build all 3 pages:
-1. **Product & Category Analysis** (Questions 1–4)
-2. **Pricing & Discount Analysis** (Questions 5–9)
-3. **Ratings & Seller Performance** (Questions 10–17)
+1. **Product & Category Analysis** 
+2. **Pricing & Discount Analysis** 
+3. **Ratings & Seller Performance** 
 
 ---
 
