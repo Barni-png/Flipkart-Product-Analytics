@@ -1,0 +1,17 @@
+
+{
+  "name": "Flipkart Analytics Theme",
+  "dataColors": [
+    "#2874F0",
+    "#FB641B",
+    "#388E3C",
+    "#FF9F00",
+    "#E53935",
+    "#5C6BC0",
+    "#26A69A",
+    "#8E24AA"
+  ],
+  "background": "#F5F7FA",
+  "foreground": "#263238",
+  "tableAccent": "#2874F0"
+}
